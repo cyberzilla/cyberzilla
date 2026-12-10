@@ -29,12 +29,31 @@
         <div class="section-title">&#x1F4E6; Latest Created Repositories</div>
         <div class="repos-grid">
 
-          <!-- PrintServices -->
+          <!-- AronUI -->
           <div class="repo-card r1">
             <div class="repo-header">
               <span class="repo-icon">&#x1F4D6;</span>
-              <span class="repo-name">PrintServices</span>
+              <span class="repo-name">AronUI</span>
               <span class="badge-new" style="color: #00ff88; background: #00ff8815; border: 1px solid #00ff8833;">NEW</span>
+            </div>
+            <div class="repo-desc">Lightweight, standalone C11 UI toolkit with Core/Platform/Backend separation — Direct2D, DirectWr...</div>
+            <div class="repo-footer">
+              <div class="repo-meta">
+                <span class="meta-item"><span class="lang-dot" style="background: #555555;"></span> C</span>
+                <span class="meta-item">&#x2B50; 0</span>
+                <span class="meta-item">&#x1F374; 0</span>
+                <span class="meta-item">&#x1F4DC; MIT</span>
+              </div>
+              <span class="repo-date">Dec 9</span>
+            </div>
+          </div>
+
+          <!-- PrintServices -->
+          <div class="repo-card r2">
+            <div class="repo-header">
+              <span class="repo-icon">&#x1F4D6;</span>
+              <span class="repo-name">PrintServices</span>
+              <span class="badge-new" style="color: #00aaff; background: #00aaff15; border: 1px solid #00aaff33;">NEW</span>
             </div>
             <div class="repo-desc">No description provided</div>
             <div class="repo-footer">
@@ -49,7 +68,7 @@
           </div>
 
           <!-- murabba -->
-          <div class="repo-card r2">
+          <div class="repo-card r3">
             <div class="repo-header">
               <span class="repo-icon">&#x1F4D6;</span>
               <span class="repo-name">murabba</span>
@@ -68,7 +87,7 @@
           </div>
 
           <!-- czQR -->
-          <div class="repo-card r3">
+          <div class="repo-card r4">
             <div class="repo-header">
               <span class="repo-icon">&#x1F4D6;</span>
               <span class="repo-name">czQR</span>
@@ -83,25 +102,6 @@
                 <span class="meta-item">&#x1F4DC; MIT</span>
               </div>
               <span class="repo-date">Sep 28</span>
-            </div>
-          </div>
-
-          <!-- czChart -->
-          <div class="repo-card r4">
-            <div class="repo-header">
-              <span class="repo-icon">&#x1F4D6;</span>
-              <span class="repo-name">czChart</span>
-              
-            </div>
-            <div class="repo-desc">charting solutions</div>
-            <div class="repo-footer">
-              <div class="repo-meta">
-                <span class="meta-item"><span class="lang-dot" style="background: #f1e05a;"></span> JavaScript</span>
-                <span class="meta-item">&#x2B50; 0</span>
-                <span class="meta-item">&#x1F374; 0</span>
-                
-              </div>
-              <span class="repo-date">Sep 25</span>
             </div>
           </div>
         </div>
