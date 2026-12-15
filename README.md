@@ -86,30 +86,30 @@
 <table>
   <tr>
     <td>
-      <a href="https://github.com/cyberzilla/czPlayer">
-        <img src="https://img.shields.io/badge/czPlayer-Kotlin%20⭐0%20🍴0-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czPlayer"/>
+      <a href="https://github.com/cyberzilla/czBlocker">
+        <img src="https://img.shields.io/badge/czBlocker-TypeScript%20⭐0%20🍴0-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czBlocker"/>
       </a>
-      <br/><sub>Android Media Player Support Skip Scenes</sub>
+      <br/><sub>Privacy-first Manifest V3 ad, tracker, social &amp; YouTube shield for Chromium and </sub>
     </td>
     <td>
-      <a href="https://github.com/cyberzilla/AronUI">
-        <img src="https://img.shields.io/badge/AronUI-C%20⭐0%20🍴0-00aaff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="AronUI"/>
+      <a href="https://github.com/cyberzilla/czPlayer">
+        <img src="https://img.shields.io/badge/czPlayer-Kotlin%20⭐0%20🍴0-00aaff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czPlayer"/>
       </a>
-      <br/><sub>Lightweight, standalone C11 UI toolkit with Core/Platform/Backend separation — D</sub>
+      <br/><sub>Android Media Player Support Skip Scenes</sub>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/cyberzilla/PrintServices">
-        <img src="https://img.shields.io/badge/PrintServices-Code%20⭐0%20🍴0-8a2be2?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="PrintServices"/>
+      <a href="https://github.com/cyberzilla/AronUI">
+        <img src="https://img.shields.io/badge/AronUI-C%20⭐0%20🍴0-8a2be2?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="AronUI"/>
       </a>
-      <br/><sub>No description</sub>
+      <br/><sub>Lightweight, standalone C11 UI toolkit with Core/Platform/Backend separation — D</sub>
     </td>
     <td>
-      <a href="https://github.com/cyberzilla/murabba">
-        <img src="https://img.shields.io/badge/murabba-TypeScript%20⭐0%20🍴1-fbbf24?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="murabba"/>
+      <a href="https://github.com/cyberzilla/PrintServices">
+        <img src="https://img.shields.io/badge/PrintServices-Code%20⭐0%20🍴0-fbbf24?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="PrintServices"/>
       </a>
-      <br/><sub>Kufi Murabba Editor</sub>
+      <br/><sub>No description</sub>
     </td>
   </tr>
 </table>

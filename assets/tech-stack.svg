@@ -29,12 +29,31 @@
         <div class="section-title">&#x1F4E6; Latest Created Repositories</div>
         <div class="repos-grid">
 
-          <!-- czPlayer -->
+          <!-- czBlocker -->
           <div class="repo-card r1">
             <div class="repo-header">
               <span class="repo-icon">&#x1F4D6;</span>
-              <span class="repo-name">czPlayer</span>
+              <span class="repo-name">czBlocker</span>
               <span class="badge-new" style="color: #00ff88; background: #00ff8815; border: 1px solid #00ff8833;">NEW</span>
+            </div>
+            <div class="repo-desc">Privacy-first Manifest V3 ad, tracker, social &amp; YouTube shield for Chromium and Firefox with ...</div>
+            <div class="repo-footer">
+              <div class="repo-meta">
+                <span class="meta-item"><span class="lang-dot" style="background: #3178c6;"></span> TypeScript</span>
+                <span class="meta-item">&#x2B50; 0</span>
+                <span class="meta-item">&#x1F374; 0</span>
+                <span class="meta-item">&#x1F4DC; MIT</span>
+              </div>
+              <span class="repo-date">Dec 15</span>
+            </div>
+          </div>
+
+          <!-- czPlayer -->
+          <div class="repo-card r2">
+            <div class="repo-header">
+              <span class="repo-icon">&#x1F4D6;</span>
+              <span class="repo-name">czPlayer</span>
+              <span class="badge-new" style="color: #00aaff; background: #00aaff15; border: 1px solid #00aaff33;">NEW</span>
             </div>
             <div class="repo-desc">Android Media Player Support Skip Scenes</div>
             <div class="repo-footer">
@@ -49,11 +68,11 @@
           </div>
 
           <!-- AronUI -->
-          <div class="repo-card r2">
+          <div class="repo-card r3">
             <div class="repo-header">
               <span class="repo-icon">&#x1F4D6;</span>
               <span class="repo-name">AronUI</span>
-              <span class="badge-new" style="color: #00aaff; background: #00aaff15; border: 1px solid #00aaff33;">NEW</span>
+              <span class="badge-new" style="color: #8a2be2; background: #8a2be215; border: 1px solid #8a2be233;">NEW</span>
             </div>
             <div class="repo-desc">Lightweight, standalone C11 UI toolkit with Core/Platform/Backend separation — Direct2D, DirectWr...</div>
             <div class="repo-footer">
@@ -68,11 +87,11 @@
           </div>
 
           <!-- PrintServices -->
-          <div class="repo-card r3">
+          <div class="repo-card r4">
             <div class="repo-header">
               <span class="repo-icon">&#x1F4D6;</span>
               <span class="repo-name">PrintServices</span>
-              <span class="badge-new" style="color: #8a2be2; background: #8a2be215; border: 1px solid #8a2be233;">NEW</span>
+              <span class="badge-new" style="color: #fbbf24; background: #fbbf2415; border: 1px solid #fbbf2433;">NEW</span>
             </div>
             <div class="repo-desc">No description provided</div>
             <div class="repo-footer">
@@ -83,25 +102,6 @@
                 
               </div>
               <span class="repo-date">Dec 7</span>
-            </div>
-          </div>
-
-          <!-- murabba -->
-          <div class="repo-card r4">
-            <div class="repo-header">
-              <span class="repo-icon">&#x1F4D6;</span>
-              <span class="repo-name">murabba</span>
-              
-            </div>
-            <div class="repo-desc">Kufi Murabba Editor</div>
-            <div class="repo-footer">
-              <div class="repo-meta">
-                <span class="meta-item"><span class="lang-dot" style="background: #3178c6;"></span> TypeScript</span>
-                <span class="meta-item">&#x2B50; 0</span>
-                <span class="meta-item">&#x1F374; 1</span>
-                <span class="meta-item">&#x1F4DC; MIT</span>
-              </div>
-              <span class="repo-date">Oct 15</span>
             </div>
           </div>
         </div>
