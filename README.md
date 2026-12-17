@@ -86,30 +86,30 @@
 <table>
   <tr>
     <td>
+      <a href="https://github.com/cyberzilla/czWelcome">
+        <img src="https://img.shields.io/badge/czWelcome-TypeScript%20⭐0%20🍴0-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czWelcome"/>
+      </a>
+      <br/><sub>Minimalist customizable New Tab startpage (Bonjourr-inspired) with trilingual EN</sub>
+    </td>
+    <td>
+      <a href="https://github.com/cyberzilla/czView">
+        <img src="https://img.shields.io/badge/czView-TypeScript%20⭐0%20🍴0-00aaff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czView"/>
+      </a>
+      <br/><sub>Default Chromium MV3 file viewer for direct web links — PDF, JSON, auto-play Lot</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
       <a href="https://github.com/cyberzilla/czBlocker">
-        <img src="https://img.shields.io/badge/czBlocker-TypeScript%20⭐0%20🍴0-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czBlocker"/>
+        <img src="https://img.shields.io/badge/czBlocker-TypeScript%20⭐0%20🍴0-8a2be2?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czBlocker"/>
       </a>
       <br/><sub>Privacy-first Manifest V3 ad, tracker, social &amp; YouTube shield for Chromium and </sub>
     </td>
     <td>
       <a href="https://github.com/cyberzilla/czPlayer">
-        <img src="https://img.shields.io/badge/czPlayer-Kotlin%20⭐0%20🍴0-00aaff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czPlayer"/>
+        <img src="https://img.shields.io/badge/czPlayer-Kotlin%20⭐0%20🍴0-fbbf24?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czPlayer"/>
       </a>
       <br/><sub>Android Media Player Support Skip Scenes</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/cyberzilla/AronUI">
-        <img src="https://img.shields.io/badge/AronUI-C%20⭐0%20🍴0-8a2be2?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="AronUI"/>
-      </a>
-      <br/><sub>Lightweight, standalone C11 UI toolkit with Core/Platform/Backend separation — D</sub>
-    </td>
-    <td>
-      <a href="https://github.com/cyberzilla/PrintServices">
-        <img src="https://img.shields.io/badge/PrintServices-Code%20⭐0%20🍴0-fbbf24?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="PrintServices"/>
-      </a>
-      <br/><sub>No description</sub>
     </td>
   </tr>
 </table>
