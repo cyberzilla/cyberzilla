@@ -86,30 +86,30 @@
 <table>
   <tr>
     <td>
-      <a href="https://github.com/cyberzilla/czWelcome">
-        <img src="https://img.shields.io/badge/czWelcome-TypeScript%20⭐0%20🍴0-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czWelcome"/>
+      <a href="https://github.com/cyberzilla/czVector-demo">
+        <img src="https://img.shields.io/badge/czVector-demo-HTML%20⭐0%20🍴0-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czVector-demo"/>
       </a>
-      <br/><sub>Minimalist customizable New Tab startpage (Bonjourr-inspired) with trilingual EN</sub>
+      <br/><sub>czVector</sub>
     </td>
     <td>
-      <a href="https://github.com/cyberzilla/czView">
-        <img src="https://img.shields.io/badge/czView-TypeScript%20⭐0%20🍴0-00aaff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czView"/>
+      <a href="https://github.com/cyberzilla/czWelcome">
+        <img src="https://img.shields.io/badge/czWelcome-TypeScript%20⭐0%20🍴0-00aaff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czWelcome"/>
       </a>
-      <br/><sub>Default Chromium MV3 file viewer for direct web links — PDF, JSON, auto-play Lot</sub>
+      <br/><sub>Minimalist customizable New Tab startpage (Bonjourr-inspired) with trilingual EN</sub>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/cyberzilla/czBlocker">
-        <img src="https://img.shields.io/badge/czBlocker-TypeScript%20⭐0%20🍴0-8a2be2?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czBlocker"/>
+      <a href="https://github.com/cyberzilla/czView">
+        <img src="https://img.shields.io/badge/czView-TypeScript%20⭐0%20🍴0-8a2be2?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czView"/>
       </a>
-      <br/><sub>Privacy-first Manifest V3 ad, tracker, social &amp; YouTube shield for Chromium and </sub>
+      <br/><sub>Default Chromium MV3 file viewer for direct web links — PDF, JSON, auto-play Lot</sub>
     </td>
     <td>
-      <a href="https://github.com/cyberzilla/czPlayer">
-        <img src="https://img.shields.io/badge/czPlayer-Kotlin%20⭐0%20🍴0-fbbf24?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czPlayer"/>
+      <a href="https://github.com/cyberzilla/czBlocker">
+        <img src="https://img.shields.io/badge/czBlocker-TypeScript%20⭐0%20🍴0-fbbf24?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czBlocker"/>
       </a>
-      <br/><sub>Android Media Player Support Skip Scenes</sub>
+      <br/><sub>Privacy-first Manifest V3 ad, tracker, social &amp; YouTube shield for Chromium and </sub>
     </td>
   </tr>
 </table>
