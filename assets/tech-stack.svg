@@ -48,11 +48,11 @@
             </div>
           </div>
 
-          <!-- czWelcome -->
+          <!-- czGreeting -->
           <div class="repo-card r2">
             <div class="repo-header">
               <span class="repo-icon">&#x1F4D6;</span>
-              <span class="repo-name">czWelcome</span>
+              <span class="repo-name">czGreeting</span>
               <span class="badge-new" style="color: #00aaff; background: #00aaff15; border: 1px solid #00aaff33;">NEW</span>
             </div>
             <div class="repo-desc">Minimalist customizable New Tab startpage (Bonjourr-inspired) with trilingual EN/ID/AR support, Q...</div>

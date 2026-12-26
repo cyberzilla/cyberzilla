@@ -92,8 +92,8 @@
       <br/><sub>czVector</sub>
     </td>
     <td>
-      <a href="https://github.com/cyberzilla/czWelcome">
-        <img src="https://img.shields.io/badge/czWelcome-TypeScript%20⭐0%20🍴0-00aaff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czWelcome"/>
+      <a href="https://github.com/cyberzilla/czGreeting">
+        <img src="https://img.shields.io/badge/czGreeting-TypeScript%20⭐0%20🍴0-00aaff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="czGreeting"/>
       </a>
       <br/><sub>Minimalist customizable New Tab startpage (Bonjourr-inspired) with trilingual EN</sub>
     </td>
