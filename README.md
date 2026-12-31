@@ -87,7 +87,7 @@
   <tr>
     <td>
       <a href="https://github.com/cyberzilla/cz-lang">
-        <img src="https://img.shields.io/badge/cz-lang-C%20⭐0%20🍴0-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="cz-lang"/>
+        <img src="https://img.shields.io/badge/cz-lang-C%20⭐1%20🍴0-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="cz-lang"/>
       </a>
       <br/><sub>No description</sub>
     </td>
